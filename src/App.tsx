@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import { useMemo } from "react";
 import { Navigate, Route, Routes } from "react-router-dom";
 import NewNote from "./Pages/NewNote";
 import Layout from "./Components/Layout";

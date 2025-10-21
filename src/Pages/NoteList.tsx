@@ -1,6 +1,6 @@
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { NavLink } from "react-router-dom";
-import type { Note, Tag } from "../App";
+import type { Tag } from "../App";
 import Select from "react-select";
 import NoteCard from "../Components/NoteCard";
 import TagsPortal from "../Components/TagsPortal";

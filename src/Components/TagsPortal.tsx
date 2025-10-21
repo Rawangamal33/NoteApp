@@ -1,4 +1,3 @@
-import React from "react";
 import ReactDOM from "react-dom";
 import type { Tag } from "../App";
 export interface TagsPortalProps {

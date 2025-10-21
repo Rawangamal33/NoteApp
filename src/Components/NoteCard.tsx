@@ -1,4 +1,3 @@
-import React from "react";
 import type { SimplifiedNote } from "../Pages/NoteList";
 import { NavLink } from "react-router-dom";
 
