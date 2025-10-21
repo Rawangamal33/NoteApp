@@ -10,8 +10,6 @@ export interface TagsPortalProps {
   deleteTags: (id: string) => void;
 }
 const TagsPortal = ({
-  isOpen,
-  onOpen,
   onClose,
   updateTags,
   deleteTags,
